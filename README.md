@@ -38,7 +38,7 @@ Warmest wishes,
 Dimitry Ivanov
 Founder of Ships.trade
 
-![Season’s Greetings from Ships.trade](images/26-12-23%20Seasons%20Greetings%20from%20Ships.trade.webp.webp)
+![Season’s Greetings from Ships.trade](images/26-12-23%20Seasons%20Greetings%20from%20Ships.trade.webp)
 
 ### [2026-11-15] Ships.trade Turns 7 - Get 50% Off 31 Days of PRO
 
